@@ -2,10 +2,10 @@
 
 The self-improving AI agent by [Nous Research](https://github.com/NousResearch/hermes-agent), packaged for Runtipi with its native dashboard.
 
-**Wizard build (v0.23.6-wizard1).** The official `nousresearch/hermes-agent:v0.23.6` image, pinned by digest, with these add-ons and nothing else changed:
+**Wizard build (v0.23.6-wizard2).** The official `nousresearch/hermes-agent:v0.23.6` image, pinned by digest, with these add-ons and nothing else changed:
 
 - **Claude Code 2.1.296**, Anthropic's official CLI (integrity-checked, auto-update off).
-- **Claude Subscription DirectSDK (Experimental)**, NousResearch's official provider plugin 0.4.1 (MIT, pinned commit `968160c`), built into Hermes' provider folder.
+- **Claude Subscription DirectSDK (Experimental)**, NousResearch's official provider plugin 0.3.0 (MIT, pinned commit `ef73726` of NousResearch/hermes-plugin-claude-subscription-directsdk; 0.3.4 and newer bill subscription requests as extra usage), built into Hermes' provider folder.
 - **Holographic memory built in**: the plugin 0.33.4 at the commit Hermes v0.23.6's own catalog pins (`20ec58e`), so agents keep their memory with no download at first start.
 
 Together they let Hermes use the Claude subscription you connect in the **AI Accounts** app. Your current model and provider stay exactly as they are until you choose Claude yourself.
