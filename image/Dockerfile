@@ -8,7 +8,7 @@
 # edit, nothing written to /opt/data, and the selected provider/model stay exactly as the owner set them.
 # BASE_IMAGE is the official Hermes image this build extends (pinned by digest). The default is the
 # legacy store's engine; ai-accounts.yml also builds the App Manager boxes' engine (v2026.9.24) from it.
-ARG BASE_IMAGE=nousresearch/hermes-agent:v0.23.6@sha256:0baca7f8fc79c3cac0b06d3537e8d2e98b5ee1283f2d7d73a763d42cabfa579b
+ARG BASE_IMAGE=ghcr.io/humanitylabs-org/hermes-agent:sha-a6d60eda2aa6d0bf59189a79647ca8e35600a141@sha256:bd3eeb4d358df073f5b20b3763e06eedf6229ec6fcbf8cecdd99d7a59d3d1b5a
 # HOLOGRAPHIC_VERSION follows the base's own catalog pin (0.30.0 for v0.23.3, 0.33.4 for v0.23.6).
 ARG HOLOGRAPHIC_VERSION=0.33.4
 FROM python:3.12-slim-bookworm@sha256:34386ef0cb081344d7ec1c103ba398e6e9f64e9ab3a1509accc92a4e24a07258 AS addons
